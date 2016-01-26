@@ -1,2 +1,2 @@
 ###Welcome to the Learning wiki!
-* [JS-Learning-Record](https://github.com/BLTeam/Learning/wiki/JS-Learning-Record)
+* [2016-01-25](https://github.com/BLTeam/Learning/wiki/20160125)
